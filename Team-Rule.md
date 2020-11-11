@@ -15,3 +15,5 @@
 ### 파일 & 생성자 이름 - Pascal-case
 -  ClientSide
 ### node & npm 버전 추후 결정
+- Node v12.18.4
+- NPM v6.14.8
