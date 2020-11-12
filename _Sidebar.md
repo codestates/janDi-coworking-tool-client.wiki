@@ -5,6 +5,6 @@
 
 기획
 - [컴포넌트](https://github.com/codestates/janDi-coworking-tool-client/wiki/Component)
-- [FlowChart](https://github.com/codestates/janDi-coworking-tool-client/wiki/Component)
+- [FlowChart](https://github.com/codestates/janDi-coworking-tool-client/wiki/Flow-Chart)
 - [WireFrame](https://github.com/codestates/janDi-coworking-tool-client/wiki/WireFrame)
 - [UI Design](https://github.com/codestates/janDi-coworking-tool-client/wiki/UI-Design)
