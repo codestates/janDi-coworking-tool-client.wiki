@@ -1,7 +1,7 @@
 [홈](https://github.com/codestates/janDi-coworking-tool-client/wiki)
 
 팀
--  [Worklog](https://github.com/codestates/JanDi-coworking-tool-server/wiki/Worklog)
+-  [Worklog](https://github.com/codestates/JanDi-coworking-tool-client/wiki/Worklog)
 -  [Team Rule](https://github.com/codestates/janDi-coworking-tool-client/wiki/Team-Rule)
 
 기획
