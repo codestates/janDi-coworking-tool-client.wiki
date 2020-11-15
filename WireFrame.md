@@ -3,7 +3,7 @@
 
 - Login
 
-![로그인](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/74b138b1-4bb3-4c73-821a-a2e0cfcca0bf/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201110T122930Z&X-Amz-Expires=86400&X-Amz-Signature=87275300bf242651252af3d6967643c0bbf7bc6ab36496644e391e990779b58f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![로그인](https://postfiles.pstatic.net/MjAyMDExMTVfMTkx/MDAxNjA1NDA4NDYwNDMz.ZjBaNO-aMYB7-fUQGLHnk2gyLawBA5bNoRf8s83vB0Qg.uP-8L4z7tyKm6gRy0tYHA-DEtDnqh1ZQgEPMidw45oEg.PNG.rosic2012/SE-1f3e9e38-da0f-4129-9cd9-ae247106bdd0.png?type=w966)
 
 
 - Signup
@@ -13,7 +13,7 @@
 
 - Main page
 
-![메인페이지](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/ab430536-b269-4797-a9d1-435c5edb1981/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20201110%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20201110T123245Z&X-Amz-Expires=86400&X-Amz-Signature=1b747f1fade61c30f86e815813f86c15abde825cec8be0739016f7807e9556f9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![메인페이지](https://postfiles.pstatic.net/MjAyMDExMTVfOTAg/MDAxNjA1NDA4NjIyNDM5.bEcgFT35m_KooP4Pv9IP53bshJRZ2hcCW2Qo3O4kYBgg.Ogoaf4Pou91pIjTWxmME1Y9BN2INOgedsAuA3gHeKWEg.PNG.rosic2012/SE-707a4c7f-e301-4ad0-984a-fb8e62319c14.png?type=w966)
 
 
 - Project page
