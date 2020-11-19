@@ -1,1 +1,3 @@
 ## 프로젝트 소개:
+
+협업용 투두리스트 사이트 janDi-coworking-tool 입니다
