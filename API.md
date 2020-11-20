@@ -14,6 +14,10 @@ API document
 
 ![](https://postfiles.pstatic.net/MjAyMDExMTlfODkg/MDAxNjA1NzYyNDg3OTI0.hzD0Wekar_xIscrACckr36I7-zWumr20IU36Aq4o4-og.oRGI_oVL54I-2RqET4W4e5Lz2tHp6-3dCISzoQJZfhEg.PNG.geonkim88/image.png?type=w773)
 ![](https://postfiles.pstatic.net/MjAyMDExMTlfMTEw/MDAxNjA1NzYyNjUwNzM5.Wm1o1kHb3ZNid-uRZ8Y-Z2Wl8aFBme-nw9WqkICPKbQg.RMc2ZC-K5kehIm2vdME2aQmySLMJYpggAX59HLmtQdMg.PNG.geonkim88/image.png?type=w773)
+
+![](https://postfiles.pstatic.net/MjAyMDExMTlfMTgz/MDAxNjA1NzY0Mzk4ODA2.paxyyTazT3cY9DahrBz48YFbef7z0uk8SYH9ItpDIUgg.du8_FnstB-xa06xMJljZZc3mqKwTYA-tsg0j3MXJ6BIg.PNG.geonkim88/image.png?type=w773)
+![](https://postfiles.pstatic.net/MjAyMDExMTlfMzYg/MDAxNjA1NzY0NDE4Njk4.e0AhNmYo7gLqQ13uWOYZOvwTD3QcPpqbYzYevr8KTHQg.wPam9c9yOZL0aBZk0x80_bud_3vHZL3lvJZ_W-wRt04g.PNG.geonkim88/image.png?type=w773)
+
 ![](https://postfiles.pstatic.net/MjAyMDExMTlfMjkx/MDAxNjA1NzYyNTYzNjE0.zh2BJvlh9x3pLGvLVXwlrVcYFIPWW7zWsoVJy5LvGGUg.HIG1BLxXZ46h9ClV7jSTrgY0wGoSz_byYBcqcU5LJFwg.PNG.geonkim88/image.png?type=w773)
 ![](https://postfiles.pstatic.net/MjAyMDExMTlfMjYw/MDAxNjA1NzYyNTkzNjkw.tEzJ7jhkC50mCznDcYycWVZCCb236zlq9Ys2QNR0C2Eg.eQKv8jUl4Msb9jJwnw63AHersGAmk8o3tzPKJZvnVwQg.PNG.geonkim88/image.png?type=w773)
 ![](https://postfiles.pstatic.net/MjAyMDExMTlfMTcw/MDAxNjA1NzYyNjg3MDYz.TPXtH0j4eWnc4AjK4kZmegHDTAWe5RWGGwHJfvKi87cg.73xEvhczIYa4B8Kg5IO0Ar9I3ERuWgVRgbsHkRWGeFQg.PNG.geonkim88/image.png?type=w773)
@@ -34,5 +38,3 @@ API document
 ![](https://postfiles.pstatic.net/MjAyMDExMTlfMTU2/MDAxNjA1NzYzMDMyMzE5.Rh58qlbCJvRS9OzfVy-fcCXGc9VyE4Vws5OzDzlyXUsg.HDJWWWcQLSz12bDSt61ps0F2qhuhnFOFGlHHtANbf_Eg.PNG.geonkim88/image.png?type=w773)
 ![](https://postfiles.pstatic.net/MjAyMDExMTlfMTQ5/MDAxNjA1NzYzMDUwMjc3.COxvIhK-RWIUI5I95t2biDVQvfz3sDjpGiHoOwOlIxIg.lrqfY_zEC2HwTDYG7LDOQ0q8pn52oHRGrT0numiHByUg.PNG.geonkim88/image.png?type=w773)
 ![](https://postfiles.pstatic.net/MjAyMDExMTlfNTAg/MDAxNjA1NzYzMDY3MzQ5.SG6pOJcerlRfTpxCMgT6lOPejFrM5PzHTKC2mQEOxCUg.kJdgihUVK6M1XVjjfI814sVw5_mmpM2VDcrKN3Z4UdQg.PNG.geonkim88/image.png?type=w773)
-![](https://postfiles.pstatic.net/MjAyMDExMTlfMTgz/MDAxNjA1NzY0Mzk4ODA2.paxyyTazT3cY9DahrBz48YFbef7z0uk8SYH9ItpDIUgg.du8_FnstB-xa06xMJljZZc3mqKwTYA-tsg0j3MXJ6BIg.PNG.geonkim88/image.png?type=w773)
-![](https://postfiles.pstatic.net/MjAyMDExMTlfMzYg/MDAxNjA1NzY0NDE4Njk4.e0AhNmYo7gLqQ13uWOYZOvwTD3QcPpqbYzYevr8KTHQg.wPam9c9yOZL0aBZk0x80_bud_3vHZL3lvJZ_W-wRt04g.PNG.geonkim88/image.png?type=w773)
