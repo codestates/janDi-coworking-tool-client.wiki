@@ -47,7 +47,7 @@
 <summary>이광섭</summary>
 <div markdown="1">     
 
-* [![](http://img.shields.io/badge/github-COLDPLAY126-black?logo=github&style=for-the-badge)](https://github.com/coldplay126)
+* [![](http://img.shields.io/badge/github-COLDPLAY126-green?logo=github&style=for-the-badge)](https://github.com/coldplay126)
 * Position: Front-End
 * Stack: React, Redux(+Redux-persist), CSS Module
 * Contributions
