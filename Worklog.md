@@ -46,7 +46,16 @@
 <details>
 <summary>이광섭</summary>
 <div markdown="1">       
-
+* Position: Front-End
+* Stack: React, Redux(+Redux-persist), CSS Module
+* Contributions
+  * UI 디자인 (Adobe XD)
+    * 로그인/투두리스트 페이지
+  * 투두리스트 페이지 CSS 및 화면 레이아웃 구현
+  * REACT Component 구성
+    * 투투리스트/로그인페이지
+  * API 요청 및 Redux 데이터 처리
+    * 투두리스트/로그인 페이지
 
 </div>
 </details>
@@ -56,7 +65,7 @@
 <summary>임민주</summary>
 <div markdown="1">       
 
-* [![](http://img.shields.io/badge/github-IMMINJU-black?logo=github&style=for-the-badge)](https://github.com/IMMINJU)
+* [![](http://img.shields.io/badge/github-COLDPLAY126-black?logo=github&style=for-the-badge)](https://github.com/coldplay126)
 * Position: Back-End
 * Stack: NODE js, EXPRESS, MYSql, Sequelize
 * Contributions
