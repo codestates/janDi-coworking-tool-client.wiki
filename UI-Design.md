@@ -24,8 +24,6 @@
 
 ![팝업](https://postfiles.pstatic.net/MjAyMDExMTVfMjI5/MDAxNjA1NDIwMzQyMTM4.--V9Wkwp2iFkUTBuCYzu72-y88_w6JsphIq8ORwWXwgg.OiS_-j7vj5UNfRpe8J23pYAOt5VrpnrbRJpKdx2xGIUg.PNG.rosic2012/______________________-______.png?type=w966)
 
-![삭제팝업](https://postfiles.pstatic.net/MjAyMDExMTVfMTA5/MDAxNjA1NDIwMzQyMTYw.wVCKYwzDiPYbxPu3jpbHzNe3FEkTt3n-yfO8l-sqR8Eg.MbSSemSQDk3bOrIkEmxSnqUSkfV3kdbiyAo-qlaLGIAg.PNG.rosic2012/______________________-_______.png?type=w966)
-
 
 - My Page
 
