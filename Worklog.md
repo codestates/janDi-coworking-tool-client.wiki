@@ -66,7 +66,7 @@
 <summary>임민주</summary>
 <div markdown="1">       
 
-* [![](http://img.shields.io/badge/github-COLDPLAY126-black?logo=github&style=for-the-badge)](https://github.com/coldplay126)
+* [![](http://img.shields.io/badge/github-IMMINJU-black?logo=github&style=for-the-badge)](https://github.com/IMMINJU)
 * Position: Back-End
 * Stack: NODE js, EXPRESS, MYSql, Sequelize
 * Contributions
